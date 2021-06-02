@@ -5,12 +5,19 @@ Auxilium-Humanitarium-API wiki!
 
 ## Datum
 
-- [Google Spreadsheet HXL-CPLP-Vocab_Auxilium-Humanitarium-API](https://docs.google.com/spreadsheets/d/1ih3ouvx_n8W5ntNcYBqoyZ2NRMdaA0LRg5F9mGriZm4/edit#gid=470146486)
+- 📝💾🧮💾📝
+  - [Google Spreadsheet HXL-CPLP-Vocab_Auxilium-Humanitarium-API](https://docs.google.com/spreadsheets/d/1ih3ouvx_n8W5ntNcYBqoyZ2NRMdaA0LRg5F9mGriZm4/edit#gid=470146486)
+
+### Trānslātiōnem Memoriam specificationem `tm.hxl`
+- 🚧⛑️🚧
+  - <https://github.com/HXL-CPLP/forum/issues/58>
 
 ## L10N
-### 🗣️📝💾 Localization [neolatīnum; de ISO639-3:eng] 💾📝🗣️
+<!-- 🗣️📝💾 Localization [neolatīnum; de ISO639-3:eng] 💾📝🗣️ -->
+### L10N Minimum
+> {% _🗣️ `l10n_codicem` 🗣️_ %}
 
-### Minimum exemplum
+#### Exemplum
 - 💾
   - <code>{% _🗣️ dominium_publicum_nomen 🗣️_ %}</code>
 - 📝
@@ -22,16 +29,21 @@ Auxilium-Humanitarium-API wiki!
     - `Public domain`
   - 🌐🗣️spa-Latn🗣️🌐
     - `Dominio público`
-  - 🌐🗣️++++++++🗣️🌐
+  - 🌐🗣️+++-++++🗣️🌐
     - -> **Google Spreadsheet HXL-CPLP-Vocab_Auxilium-Humanitarium-API**
       - 😊
-### Exemplum, linguam
+### Exemplum, linguam: {% _🗣️ `📝hapi_linguam📝` `l10n_codicem` `📝hapi_linguam📝` 🗣️_ %}
 - 💾
   - <code>{% _🗣️ 📝lat-Latn📝 dominium_publicum_nomen 📝lat-Latn📝 🗣️_ %}</code>
 - 📝
-  - 🌐🗣️lat-Latn🗣️🌐 ;  🌐🗣️por-Latn🗣️🌐; 🌐🗣️eng-Latn🗣️🌐; 🌐🗣️spa-Latn🗣️🌐; (...)
+  - 🌐🗣️lat-Latn🗣️🌐 ;  🌐🗣️por-Latn🗣️🌐; 🌐🗣️eng-Latn🗣️🌐; 🌐🗣️spa-Latn🗣️🌐; 🌐🗣️+++-++++🗣️🌐
     - `Dominium publicum`
 
+
+
+-----
+
+# _[por]TODO: remover a partir daqui, esta parte é um rascunho[por]_
 
 <h2>L10N</h2>
 <!-- TEST CODE -->
