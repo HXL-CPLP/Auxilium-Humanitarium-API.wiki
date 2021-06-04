@@ -15,11 +15,11 @@ Auxilium-Humanitarium-API wiki!
 ## L10N
 <!-- 🗣️📝💾 Localization [neolatīnum; de ISO639-3:eng] 💾📝🗣️ -->
 ### L10N Minimum
-> {% _🗣️ `l10n_codicem` 🗣️_ %}
+> {% \_🗣️ `l10n_codicem` 🗣️\_ %}
 
 #### Exemplum
 - 💾
-  - <code>{% _🗣️ dominium_publicum_nomen 🗣️_ %}</code>
+  - <code>{% \_🗣️ dominium_publicum_nomen 🗣️\_ %}</code>
 - 📝
   - 🌐🗣️lat-Latn🗣️🌐
     - `Dominium publicum`
@@ -32,9 +32,9 @@ Auxilium-Humanitarium-API wiki!
   - 🌐🗣️+++-++++🗣️🌐
     - -> **Google Spreadsheet HXL-CPLP-Vocab_Auxilium-Humanitarium-API**
       - 😊
-### Exemplum, linguam: {% _🗣️ `📝hapi_linguam📝` `l10n_codicem` `📝hapi_linguam📝` 🗣️_ %}
+### Exemplum, linguam: {% \_🗣️ `📝hapi_linguam📝` `l10n_codicem` `📝hapi_linguam📝` 🗣️\_ %}
 - 💾
-  - <code>{% _🗣️ 📝lat-Latn📝 dominium_publicum_nomen 📝lat-Latn📝 🗣️_ %}</code>
+  - <code>{% \_🗣️ 📝lat-Latn📝 dominium_publicum_nomen 📝lat-Latn📝 🗣️\_ %}</code>
 - 📝
   - 🌐🗣️lat-Latn🗣️🌐 ;  🌐🗣️por-Latn🗣️🌐; 🌐🗣️eng-Latn🗣️🌐; 🌐🗣️spa-Latn🗣️🌐; 🌐🗣️+++-++++🗣️🌐
     - `Dominium publicum`
@@ -52,11 +52,11 @@ Auxilium-Humanitarium-API wiki!
   <dl>
     <dt>Padrão (usa informações do contexto)</dt>
     <dt>{% raw %}<code>{% _🗣️ L10N_ego_summarius 🗣️_ %}</code>{% endraw %}</dt>
-    <dd><output>{% _🗣️ L10N_ego_summarius 🗣️_ %}</output></dd>
+    <dd><output>...</output></dd>
 
     <dt>Explicitamente escreva em por-Latn, independente do contexto da página</dt>
-    <dt>{% raw %}<code>{% _🗣️ 📝por-Latn📝 L10N_ego_summarius 📝por-Latn📝 🗣️_ %}</code>{% endraw %}</dt>
-    <dd><output>{% _🗣️ 📝por-Latn📝 L10N_ego_summarius 📝por-Latn📝 🗣️_ %}</output></dd>
+    <dt>{% raw %}<code>{% \_🗣️ 📝por-Latn📝 L10N_ego_summarius 📝por-Latn📝 🗣️\_ %}</code>{% endraw %}</dt>
+    <dd><output>...</output></dd>
 
     <dt>Imprima no idioma do contexto, porém a variável de entrada é spa-Latn, não um código</dt>
     <dt>{% raw %}<code>{% _🗣️ 👁️spa-Latn👁️ Idioma español (Alfabeto latino) 👁️spa-Latn👁️ 🗣️_ %}</code>{% endraw %}</dt>
