@@ -39,14 +39,85 @@ Auxilium-Humanitarium-API wiki!
   - 🌐🗣️lat-Latn🗣️🌐 ;  🌐🗣️por-Latn🗣️🌐; 🌐🗣️eng-Latn🗣️🌐; 🌐🗣️spa-Latn🗣️🌐; 🌐🗣️+++-++++🗣️🌐
     - `Dominium publicum`
 
+### Exemplum, non-codicem
 
+> **\_[por] Aviso: esta funcionalidade ainda não está implementada 100%. [por]\_**
+
+- 💾
+  - <code>{% \_🗣️ 👁️lat-Latn👁️ _👂Dominium publicum👂_ 👁️lat-Latn👁️ 🗣️\_ %}</code>
+- 📝
+  - 🌐🗣️lat-Latn🗣️🌐
+    - `Dominium publicum`
+  - 🌐🗣️por-Latn🗣️🌐
+    - `Domínio público`
+  - 🌐🗣️eng-Latn🗣️🌐
+    - `Public domain`
+  - 🌐🗣️spa-Latn🗣️🌐
+    - `Dominio público`
+  - 🌐🗣️+++-++++🗣️🌐
+    - -> **Google Spreadsheet HXL-CPLP-Vocab_Auxilium-Humanitarium-API**
+      - 😊
 
 -----
+
+
+## Filtrum Collēctiōnem
+> Trivia:
+> - 'filtrum' (Latine linguam)
+>   - https://en.wiktionary.org/wiki/filtrum#Latin
+>     - 'Filter' (Lingua Anglica)
+>       - https://en.wiktionary.org/wiki/filter
+> - 'Collēctiōnem' (Latine linguam)
+>   - https://en.wiktionary.org/wiki/collectio#Latin
+
+### Shopify Liquid
+
+- <https://shopify.github.io/liquid/>
+
+### Jekyll Liquid
+
+- <https://jekyllrb.com/docs/liquid/>
+  - <https://gist.github.com/JJediny/a466eed62cee30ad45e2>
+  - TODO: \_[por]Adicionar outros exemplos de documentação rápida [por]\_
+
+### Hapi
+
+#### L10N
+- Archīvum: `_plugins/jekyll_hapi_translationem.rb`
+
+#### `bellum_json`
+- Archīvum: `_plugins/jekyll_liquify.rb`
+- alternātīvum: Jekyll `jsonify` https://jekyllrb.com/docs/liquid/filters/#data-to-json
+
+**Exemplum I, .json**
+```html
+<!-- json exemplum -->
+{{ site.data.hapi | bellum_json | xml_escape }}
+```
+
+**Exemplum II, .html**
+
+```html
+<!-- html exemplum -->
+<pre>{{ site.data.hapi | bellum_json | xml_escape }}</pre>
+```
+
+
+#### `liquify`
+- Archīvum: `_plugins/jekyll_liquify.rb`
+
+```html
+{{- site.data['mappam-situm'] | bellum_json | liquify -}}
+```
+
+
+
+<!--
 
 # _[por]TODO: remover a partir daqui, esta parte é um rascunho[por]_
 
 <h2>L10N</h2>
-<!-- TEST CODE -->
+
 <h3>🗣️📝💾 Localization [neolatīnum; de ISO639-3:eng] 💾📝🗣️</h3>
 <p>
   <dl>
@@ -81,7 +152,6 @@ Auxilium-Humanitarium-API wiki!
 
     <dt>Exemplum III</dt>
     <dt>_[por]Strings padrões de software (não deve ser usado para testes externos)[por]_</dt>
-    <!-- <dt>{% raw %}<code>{% _ I18N_إختبار_טעסט_测试_테스트_испытание_I18N _ %}</code>{% endraw %}</dt> -->
     <dd><output>{% _ I18N_إختبار_טעסט_测试_테스트_испытание_I18N _ %}</output></dd>
   </dl>
 </p>
@@ -162,4 +232,5 @@ Auxilium-Humanitarium-API wiki!
 </pre>
 {% endraw %}
 
-<!-- TEST CODE -->
+-->
+
